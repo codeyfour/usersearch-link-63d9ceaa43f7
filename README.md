@@ -49,3 +49,5 @@ This is an **educational synthesis**, not legal, financial, or operational advic
 thresholds, and tools change; verify against the cited primary sources before relying on anything
 here. Nothing in this repository should be used to target private individuals or to conduct
 unauthorized access; see the *OSINT Ethics* article.
+
+Made by [justinhorn.pro](https://justinhorn.pro)
